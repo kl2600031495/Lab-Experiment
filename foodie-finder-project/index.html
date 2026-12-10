@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover restaurants and delicious food near you.">
+  <title>Foodie Finder | Discover Great Food</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#" aria-label="Foodie Finder home"><span class="brand-mark">🍴</span> Foodie<span>Finder</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#restaurants">Restaurants</a>
+        <a href="#about">About</a>
+      </div>
+      <a class="nav-cta" href="#restaurants">Explore food <span>→</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content container">
+        <div class="hero-copy">
+          <p class="eyebrow">GOOD FOOD. GOOD MOOD.</p>
+          <h1>Find your next<br><span>favourite meal.</span></h1>
+          <p class="hero-description">Discover popular restaurants, explore tasty categories and find something delicious for every craving.</p>
+          <a class="primary-button" href="#restaurants">Explore restaurants <span>→</span></a>
+          <div class="hero-note"><span class="note-icon">★</span> Hand-picked places you'll love</div>
+        </div>
+        <div class="hero-art" aria-label="Illustration of a delicious burger meal">
+          <div class="hero-circle"></div>
+          <div class="food-emoji">🍔</div>
+          <div class="floating-tag tag-one">🍟 Crispy & fresh</div>
+          <div class="floating-tag tag-two">❤️ Made with love</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="categories section container" id="categories">
+      <div class="section-heading">
+        <div><p class="eyebrow">WHAT ARE YOU CRAVING?</p><h2>Explore categories</h2></div>
+        <p>Choose a flavour and let the food adventure begin.</p>
+      </div>
+      <div class="category-list">
+        <a class="category-item" href="#restaurants"><span>🍕</span><strong>Pizza</strong></a>
+        <a class="category-item" href="#restaurants"><span>🍔</span><strong>Burgers</strong></a>
+        <a class="category-item" href="#restaurants"><span>🍜</span><strong>Noodles</strong></a>
+        <a class="category-item" href="#restaurants"><span>🥗</span><strong>Healthy</strong></a>
+        <a class="category-item" href="#restaurants"><span>🍰</span><strong>Desserts</strong></a>
+        <a class="category-item" href="#restaurants"><span>☕</span><strong>Drinks</strong></a>
+      </div>
+    </section>
+
+    <section class="restaurants section" id="restaurants">
+      <div class="container">
+        <div class="section-heading restaurant-heading">
+          <div><p class="eyebrow">A LITTLE SOMETHING FOR EVERYONE</p><h2>Popular restaurants</h2></div>
+          <label class="search-box"><span>⌕</span><input id="restaurantSearch" type="search" placeholder="Search restaurants..." aria-label="Search restaurants"></label>
+        </div>
+        <div class="filter-row" aria-label="Restaurant filters">
+          <button class="filter-button active" data-filter="all">All places</button>
+          <button class="filter-button" data-filter="Indian">Indian</button>
+          <button class="filter-button" data-filter="Italian">Italian</button>
+          <button class="filter-button" data-filter="Fast Food">Fast food</button>
+          <button class="filter-button" data-filter="Desserts">Desserts</button>
+        </div>
+
+        <div class="restaurant-grid" id="restaurantGrid">
+          <article class="restaurant-card" data-category="Italian" data-name="Bella Italia">
+            <div class="restaurant-image image-pizza"><span>🍕</span><span class="image-label">BEST SELLER</span></div>
+            <div class="card-content"><div class="card-title"><h3>Bella Italia</h3><span class="rating">★ 4.8</span></div><p class="cuisine">Italian · Pizza · Pasta</p><div class="card-meta"><span>◷ 25–35 min</span><span>₹₹ · 1.2 km</span></div><a href="#about" class="card-link">View restaurant <span>→</span></a></div>
+          </article>
+          <article class="restaurant-card" data-category="Fast Food" data-name="Burger Barn">
+            <div class="restaurant-image image-burger"><span>🍔</span></div>
+            <div class="card-content"><div class="card-title"><h3>Burger Barn</h3><span class="rating">★ 4.6</span></div><p class="cuisine">Fast Food · Burgers · Fries</p><div class="card-meta"><span>◷ 15–25 min</span><span>₹ · 0.8 km</span></div><a href="#about" class="card-link">View restaurant <span>→</span></a></div>
+          </article>
+          <article class="restaurant-card" data-category="Indian" data-name="Spice Garden">
+            <div class="restaurant-image image-indian"><span>🍛</span><span class="image-label">POPULAR</span></div>
+            <div class="card-content"><div class="card-title"><h3>Spice Garden</h3><span class="rating">★ 4.9</span></div><p class="cuisine">Indian · Biryani · North Indian</p><div class="card-meta"><span>◷ 30–40 min</span><span>₹₹ · 2.0 km</span></div><a href="#about" class="card-link">View restaurant <span>→</span></a></div>
+          </article>
+          <article class="restaurant-card" data-category="Desserts" data-name="Sugar & Spoon">
+            <div class="restaurant-image image-dessert"><span>🍰</span></div>
+            <div class="card-content"><div class="card-title"><h3>Sugar & Spoon</h3><span class="rating">★ 4.7</span></div><p class="cuisine">Desserts · Cakes · Bakery</p><div class="card-meta"><span>◷ 20–30 min</span><span>₹₹ · 1.5 km</span></div><a href="#about" class="card-link">View restaurant <span>→</span></a></div>
+          </article>
+          <article class="restaurant-card" data-category="Indian" data-name="Dosa District">
+            <div class="restaurant-image image-dosa"><span>🥞</span></div>
+            <div class="card-content"><div class="card-title"><h3>Dosa District</h3><span class="rating">★ 4.5</span></div><p class="cuisine">South Indian · Dosa · Idli</p><div class="card-meta"><span>◷ 15–25 min</span><span>₹ · 0.9 km</span></div><a href="#about" class="card-link">View restaurant <span>→</span></a></div>
+          </article>
+          <article class="restaurant-card" data-category="Fast Food" data-name="Wok This Way">
+            <div class="restaurant-image image-noodles"><span>🍜</span></div>
+            <div class="card-content"><div class="card-title"><h3>Wok This Way</h3><span class="rating">★ 4.6</span></div><p class="cuisine">Asian · Noodles · Chinese</p><div class="card-meta"><span>◷ 25–35 min</span><span>₹₹ · 1.8 km</span></div><a href="#about" class="card-link">View restaurant <span>→</span></a></div>
+          </article>
+        </div>
+        <p class="empty-message" id="emptyMessage" hidden>No restaurants match your search. Try another name or filter.</p>
+      </div>
+    </section>
+
+    <section class="about-section section container" id="about">
+      <div class="about-icon">🥘</div>
+      <div><p class="eyebrow">MADE FOR FOOD LOVERS</p><h2>Good food brings people together.</h2><p>Foodie Finder is a sample restaurant discovery website created as a responsive web design lab project using CSS Flexbox, CSS Grid and media queries.</p></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner"><a class="brand footer-brand" href="#">🍴 Foodie<span>Finder</span></a><p>Made with ❤️ for food lovers.</p><p>© <span id="year"></span> Foodie Finder. Student project demo.</p></div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

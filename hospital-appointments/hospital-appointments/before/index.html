@@ -1,0 +1,57 @@
+<html>
+<head>
+<title>Hospital</title>
+<style>
+  .a{background:#4aa3df;padding:20px;color:#9fd0f0}
+  .b{float:left;margin:10px}
+  .c{font-size:28px;color:#aaa}
+  .d{color:#bbb;font-size:12px}
+  .e{background:#eee;padding:10px;margin:10px}
+  .btn{background:#7fc4ef;color:#fff;padding:8px;border:0;cursor:pointer}
+  input,select{outline:none;border:1px solid #ccc;padding:5px;margin:3px}
+</style>
+</head>
+<body>
+<div class="a">
+  <div class="c">City Care Hospital</div>
+  <div>
+    <span onclick="location='#services'">Services</span> |
+    <span onclick="location='#doctors'">Doctors</span> |
+    <span onclick="location='#book'">Book</span>
+  </div>
+</div>
+
+<div>
+  <div class="c">Welcome</div>
+  <div class="d">Quality care, 24 hours a day.</div>
+</div>
+
+<div id="services">
+  <div class="c">Our Services</div>
+  <div class="b e"><div><b>Cardiology</b></div><div class="d">Heart care and tests.</div></div>
+  <div class="b e"><div><b>Pediatrics</b></div><div class="d">Care for children.</div></div>
+  <div class="b e"><div><b>Orthopedics</b></div><div class="d">Bones and joints.</div></div>
+</div>
+
+<div id="doctors" style="clear:both">
+  <div class="c">Our Doctors</div>
+  <div class="b e"><img src="doctor1.jpg"><div><b>Dr. A. Rao</b></div><div class="d">Cardiologist</div></div>
+  <div class="b e"><img src="doctor2.jpg"><div><b>Dr. S. Mehta</b></div><div class="d">Pediatrician</div></div>
+</div>
+
+<div id="book" style="clear:both">
+  <div class="c">Book an Appointment</div>
+  <div>
+    Name <input type="text" placeholder="Name"><br>
+    <input type="text" placeholder="Phone"><br>
+    <input type="text" placeholder="Email"><br>
+    <input type="text" placeholder="Date"><br>
+    <select><option>Department</option><option>Cardiology</option><option>Pediatrics</option></select><br>
+    <input type="text" placeholder="Reason"><br>
+    <div class="btn" onclick="alert('Booked')">Submit</div>
+  </div>
+</div>
+
+<div class="d" style="clear:both">City Care Hospital &copy; 2026</div>
+</body>
+</html>

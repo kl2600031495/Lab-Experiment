@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>City Care Hospital – Services, Doctors and Appointments</title>
+  <meta name="description" content="Find hospital services, meet our doctors and book a patient appointment online at City Care Hospital.">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/form.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <p class="brand">City Care Hospital</p>
+    <nav aria-label="Primary">
+      <ul class="nav-list">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#doctors">Doctors</a></li>
+        <li><a href="#appointment">Book an appointment</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="page-title">
+      <h1 id="page-title">Care that is open to everyone, day and night</h1>
+      <p>Our emergency department is open 24 hours. Book a routine appointment online in about two minutes.</p>
+      <a class="button" href="#appointment">Book an appointment</a>
+    </section>
+
+    <section id="services" aria-labelledby="services-title">
+      <h2 id="services-title">Hospital services</h2>
+      <ul class="card-grid">
+        <li>
+          <article>
+            <h3>Cardiology</h3>
+            <p>Heart checks, ECG and long-term care for heart conditions.</p>
+          </article>
+        </li>
+        <li>
+          <article>
+            <h3>Pediatrics</h3>
+            <p>Vaccinations, growth checks and care for children of all ages.</p>
+          </article>
+        </li>
+        <li>
+          <article>
+            <h3>Orthopedics</h3>
+            <p>Treatment for bones, joints and sports injuries.</p>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <section id="doctors" aria-labelledby="doctors-title">
+      <h2 id="doctors-title">Our doctors</h2>
+      <ul class="card-grid">
+        <li>
+          <article>
+            <figure>
+              <img src="images/dr-rao.svg" alt="Dr. A. Rao, smiling, in a white coat" width="160" height="160">
+              <figcaption>
+                <h3>Dr. A. Rao</h3>
+                <p>Cardiologist, 15 years of experience</p>
+              </figcaption>
+            </figure>
+          </article>
+        </li>
+        <li>
+          <article>
+            <figure>
+              <img src="images/dr-mehta.svg" alt="Dr. S. Mehta, smiling, in a white coat" width="160" height="160">
+              <figcaption>
+                <h3>Dr. S. Mehta</h3>
+                <p>Pediatrician, 10 years of experience</p>
+              </figcaption>
+            </figure>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <section id="appointment" aria-labelledby="appointment-title">
+      <h2 id="appointment-title">Book an appointment</h2>
+      <p id="form-hint">Fields marked with <span aria-hidden="true">*</span><span class="visually-hidden">an asterisk</span> are required.</p>
+
+      <div id="error-summary" class="error-summary" role="alert" tabindex="-1" hidden>
+        <h3 id="error-summary-title">Please fix the following</h3>
+        <ul id="error-list"></ul>
+      </div>
+
+      <form id="appointment-form" action="#" method="post" novalidate aria-describedby="form-hint">
+        <fieldset>
+          <legend>Patient details</legend>
+
+          <div class="field">
+            <label for="full-name">Full name <span aria-hidden="true">*</span></label>
+            <input id="full-name" name="full-name" type="text" autocomplete="name" required aria-describedby="full-name-error">
+            <p class="error" id="full-name-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone number <span aria-hidden="true">*</span></label>
+            <p class="hint" id="phone-hint">10 digits, for example 9876543210</p>
+            <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" required pattern="[0-9]{10}" aria-describedby="phone-hint phone-error">
+            <p class="error" id="phone-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="email">Email address <span aria-hidden="true">*</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+            <p class="error" id="email-error" hidden></p>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Appointment details</legend>
+
+          <div class="field">
+            <label for="department">Department <span aria-hidden="true">*</span></label>
+            <select id="department" name="department" required aria-describedby="department-error">
+              <option value="">Select a department</option>
+              <option value="cardiology">Cardiology</option>
+              <option value="pediatrics">Pediatrics</option>
+              <option value="orthopedics">Orthopedics</option>
+            </select>
+            <p class="error" id="department-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="date">Preferred date <span aria-hidden="true">*</span></label>
+            <input id="date" name="date" type="date" required aria-describedby="date-error">
+            <p class="error" id="date-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="reason">Reason for visit <span class="optional">(optional)</span></label>
+            <textarea id="reason" name="reason" rows="4" maxlength="500"></textarea>
+          </div>
+
+          <fieldset class="radio-group">
+            <legend>How should we contact you? <span aria-hidden="true">*</span></legend>
+            <div class="radio-row">
+              <input type="radio" id="contact-phone" name="contact" value="phone" required aria-describedby="contact-error">
+              <label for="contact-phone">Phone call</label>
+            </div>
+            <div class="radio-row">
+              <input type="radio" id="contact-email" name="contact" value="email">
+              <label for="contact-email">Email</label>
+            </div>
+            <p class="error" id="contact-error" hidden></p>
+          </fieldset>
+        </fieldset>
+
+        <button type="submit" class="button">Book appointment</button>
+      </form>
+
+      <p id="form-status" class="form-status" role="status" tabindex="-1"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 City Care Hospital. Emergency? Call 108.</p>
+  </footer>
+</body>
+</html>
